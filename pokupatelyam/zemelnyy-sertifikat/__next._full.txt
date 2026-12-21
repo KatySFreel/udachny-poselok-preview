@@ -1,0 +1,170 @@
+1:"$Sreact.fragment"
+4:"/udachny-poselok-preview/_next/static/chunks/314jk5v79m6xr.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:I[97367,["$4"],"OutletBoundary"]
+c:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$4"],"$e"]
+11:"MetadataBoundary"
+12:I[97367,["$4"],"$11"]
+14:I[68027,["$4"],"default",1]
+:HL["/udachny-poselok-preview/_next/static/chunks/3w8sdftwwd0sc.css","style"]
+:HL["/udachny-poselok-preview/_next/static/chunks/2fg_qxybnx08d.css","style"]
+:HL["/udachny-poselok-preview/_next/static/chunks/07o4hw9jhfo90.css","style"]
+7:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$La",[["$","link","0",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/07o4hw9jhfo90.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/udachny-poselok-preview/_next/static/chunks/42to1-4vye5hg.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+8:[["children",{"s":"zemelnyy-sertifikat","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q9"}]]
+3:[["children",{"s":"pokupatelyam","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+0:{"P":null,"c":["","pokupatelyam","zemelnyy-sertifikat",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/3w8sdftwwd0sc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/2fg_qxybnx08d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/udachny-poselok-preview/_next/static/chunks/314jk5v79m6xr.js","async":true,"nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[["$","link","0",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/3w8sdftwwd0sc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/2fg_qxybnx08d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ZqHo5LdLQqqarg9b1tbfu"}
+19:I[19130,["$4"],"CmsProvider"]
+:HL["/udachny-poselok-preview/fonts/Evolventa-Regular.woff","font",{"crossOrigin":"anonymous","type":"font/woff"}]
+:HL["/udachny-poselok-preview/fonts/manrope-cyrillic-wght-normal.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/udachny-poselok-preview/fonts/playfair-display-cyrillic-400-italic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+7:C
+15:T681,@font-face{font-family:"Evolventa";src:url("/udachny-poselok-preview/fonts/Evolventa-Regular.woff");font-style:normal;font-weight:400;font-display:swap;}@font-face{font-family:"Manrope Variable";src:url("/udachny-poselok-preview/fonts/manrope-cyrillic-wght-normal.woff2");font-style:normal;font-weight:200 800;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}@font-face{font-family:"Manrope Variable";src:url("/udachny-poselok-preview/fonts/manrope-latin-wght-normal.woff2");font-style:normal;font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face{font-family:"Playfair Display";src:url("/udachny-poselok-preview/fonts/playfair-display-cyrillic-400-italic.woff2");font-style:italic;font-weight:400;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}@font-face{font-family:"Playfair Display";src:url("/udachny-poselok-preview/fonts/playfair-display-latin-400-italic.woff2");font-style:italic;font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face{font-family:"Playfair Display";src:url("/udachny-poselok-preview/fonts/playfair-display-latin-500-italic.woff2");font-style:italic;font-weight:500;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}16:["$","style",null,{"children":".hero .hero__background img, .hero .hero__content > *, .hero .hero__offers, [data-cover-motion] > :is(img, h1), [data-cover-motion] [data-cover-part] { animation: none !important; }"}]
+2:["$","html",null,{"lang":"ru","children":[["$","head",null,{"children":[[[["$","link","Evolventa-Regular.woff",{"rel":"preload","as":"font","href":"/udachny-poselok-preview/fonts/Evolventa-Regular.woff","crossOrigin":"anonymous","type":"font/woff"}],["$","link","manrope-cyrillic-wght-normal.woff2",{"rel":"preload","as":"font","href":"/udachny-poselok-preview/fonts/manrope-cyrillic-wght-normal.woff2","crossOrigin":"anonymous","type":"font/woff2"}],["$","link","playfair-display-cyrillic-400-italic.woff2",{"rel":"preload","as":"font","href":"/udachny-poselok-preview/fonts/playfair-display-cyrillic-400-italic.woff2","crossOrigin":"anonymous","type":"font/woff2"}]],["$","style",null,{"children":"$15"}]],["$","noscript",null,{"children":"$16"}]]}],["$","body",null,{"children":["$L17","$L18",null,["$","$L19",null,{"values":{"data.housePages.project.uyutnyy.price":"2 810 000 ₽","data.housePages.project.uyutnyy.area":"48 м²","data.housePages.project.uyutnyy.features.2.value":"6 × 8 м","data.housePages.project.uyutnyy.dimensions":"6 × 8 м","data.housePages.project.smayl.price":"4 700 000 ₽","data.housePages.project.smayl.area":"66 м²","data.housePages.project.smayl.features.2.value":"9 × 6 м","data.housePages.project.smayl.dimensions":"9 × 6 м","data.housePages.project.panorama.price":"5 800 000 ₽","data.housePages.project.panorama.area":"91 м²","data.housePages.project.panorama.features.2.value":"7 × 13 м","data.housePages.project.panorama.dimensions":"7 × 13 м","data.housePages.project.bjerk.price":"7 500 000 ₽","data.housePages.project.bjerk.area":"112 м²","data.housePages.project.bjerk.features.2.value":"11 × 7,7 м","data.housePages.project.bjerk.dimensions":"11 × 7,7 м","data.housePages.project.family.price":"7 800 000 ₽","data.housePages.project.family.area":"107 м²","data.housePages.project.family.features.2.value":"11,2 × 8 м","data.housePages.project.family.dimensions":"11,2 × 8 м","data.housePages.project.simo.price":"10 100 000 ₽","data.housePages.project.simo.area":"127 м²","data.housePages.project.simo.features.2.value":"12,8 × 13 м","data.housePages.project.simo.dimensions":"12,8 × 13 м","data.housePages.project.resten.price":"5 400 000 ₽","data.housePages.project.resten.area":"87 м²","data.housePages.project.resten.features.2.value":"9 × 9,5 м","data.housePages.project.resten.dimensions":"9 × 9,5 м","data.housePages.ready.resten.price":"11 000 000 ₽","data.housePages.ready.resten.area":"87 м²","data.housePages.ready.resten.features.2.value":"9 × 9,5 м","data.housePages.ready.resten.dimensions":"9 × 9,5 м","data.housePages.ready.resten-2.price":"8 000 000 ₽","data.housePages.ready.resten-2.area":"87 м²","data.housePages.ready.resten-2.features.2.value":"9 × 9,5 м","data.housePages.ready.resten-2.dimensions":"9 × 9,5 м"},"children":"$L1a"}]]}]]}]
+1b:I[67189,["$4"],"FormSimulation"]
+1c:I[69304,["$4"],"LeadTracking"]
+1d:I[81888,["$4"],"CookieConsent"]
+1e:"/udachny-poselok-preview/_next/static/chunks/42to1-4vye5hg.js"
+1f:I[48303,["$4","$1e"],"SiteHeader"]
+:HL["/udachny-poselok-preview/images/not-found/meadow.webp","image",{"fetchPriority":"high"}]
+:HL["/udachny-poselok-preview/images/not-found/404.svg","image"]
+:HL["/udachny-poselok-preview/_next/static/chunks/1ac7zjs71bs3x.css","style"]
+:HL["/udachny-poselok-preview/images/certificate/family-forest.webp","image",{"imageSrcSet":"/udachny-poselok-preview/images/certificate/family-forest-640.webp 640w, /udachny-poselok-preview/images/certificate/family-forest-1280.webp 1280w, /udachny-poselok-preview/images/certificate/family-forest-1920.webp 1920w, /udachny-poselok-preview/images/certificate/family-forest.webp 2000w","imageSizes":"100vw","fetchPriority":"high"}]
+:HL["/udachny-poselok-preview/icons/arrow.svg","image"]
+:HL["/udachny-poselok-preview/icons/preloader-ring.svg","image"]
+:HL["/udachny-poselok-preview/icons/preloader-symbol.svg","image"]
+20:[["$","source",null,{"media":"(width < 768px)","srcSet":"/udachny-poselok-preview/images/about/seal-mobile.svg","width":165,"height":172}],["$","img",null,{"src":"/udachny-poselok-preview/images/not-found/seal.svg","width":255,"height":266,"alt":"","loading":"eager"}]]
+21:[["$","source",null,{"media":"(width < 768px)","srcSet":"/udachny-poselok-preview/icons/settlement-arrow-mobile.svg","width":18.3848,"height":18.3848}],["$","img",null,{"src":"/udachny-poselok-preview/icons/arrow.svg","alt":"","width":24.513,"height":24.513}]]
+1a:["$","$L1b",null,{"enabled":true,"children":["$","$L1c",null,{"children":["$","$L1d",null,{"counterId":"$undefined","roistatKey":"$undefined","preview":false,"cookiePreviewAvailable":false,"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"cover-header-page sxuMuG_page","children":[["$","$L1f",null,{"coverId":"not-found-cover"}],["$","main",null,{"id":"not-found-cover","className":"sxuMuG_screen","children":[["$","img",null,{"className":"sxuMuG_background","src":"/udachny-poselok-preview/images/not-found/meadow.webp","alt":"","fetchPriority":"high"}],["$","div",null,{"className":"sxuMuG_composition","children":[["$","div",null,{"className":"sxuMuG_copy","children":[["$","h1",null,{"aria-label":"404 — Страница не найдена","data-motion":"entering","children":["$","img",null,{"src":"/udachny-poselok-preview/images/not-found/404.svg","width":370.915,"height":158.786,"alt":"404"}]}],["$","p",null,{"children":"Кажется, такой страницы не существует или адрес страницы набран неверно. Попробуйте ещё раз или перейдите на главную страницу сайта"}]]}],["$","a",null,{"aria-label":"На главную","href":"/udachny-poselok-preview/","className":"dW0-XG_link sxuMuG_homeLink","children":[["$","picture",null,{"className":"dW0-XG_seal","children":"$20"}],["$","span",null,{"className":"dW0-XG_content","children":[["$","span",null,{"className":"dW0-XG_label","children":[["$","span",null,{"className":"dW0-XG_desktopLabel","children":"На главную"}],["$","span",null,{"className":"dW0-XG_mobileLabel","children":"Подробнее"}]]}],["$","span",null,{"className":"action__icon","aria-hidden":true,"children":["$","picture",null,{"children":"$21"}]}]]}]]}]]}]]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/07o4hw9jhfo90.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/1ac7zjs71bs3x.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]
+a:["$","div",null,{"className":"mGHnLW_page cover-header-page","data-lead-page-context":"$undefined","children":["$undefined",["$","$L1f",null,{"coverId":"certificate-cover"}],["$","main",null,{"id":"certificate-main","children":[["$","section",null,{"className":"shell mGHnLW_hero poywlG_hero","id":"certificate-cover","data-cover-motion":true,"aria-labelledby":"certificate-title","children":[["$","div",null,{"className":"mGHnLW_heroIntro","children":[["$","h1",null,{"id":"certificate-title","data-cover-part":"title","children":["Ваш семейный участок — ",["$","em",null,{"children":"с Земельным сертификатом"}]]}],["$","p",null,{"data-cover-part":"description","children":"Поможем подобрать участок в Ленинградской области, разобраться в порядке использования сертификата и оформить землю в собственность."}]]}],["$","div",null,{"className":"mGHnLW_heroPhoto poywlG_photo","data-cover-image":true,"data-cover-parallax":true,"children":["$","img",null,{"alt":"Семья с детьми гуляет в лесу возле загородного дома","width":2000,"height":3000,"fetchPriority":"high","src":"/udachny-poselok-preview/images/certificate/family-forest.webp","srcSet":"/udachny-poselok-preview/images/certificate/family-forest-640.webp 640w, /udachny-poselok-preview/images/certificate/family-forest-1280.webp 1280w, /udachny-poselok-preview/images/certificate/family-forest-1920.webp 1920w, /udachny-poselok-preview/images/certificate/family-forest.webp 2000w","sizes":"100vw"}]}],["$","a",null,{"data-cover-part":"actions","href":"#certificate-consultation","data-lead-form":"land-certificate","data-lead-button":"{\"buttonId\":\"certificate-hero\",\"buttonLabel\":\"Подобрать участок по сертификату\",\"placement\":\"hero\"}","data-lead-defer-to":"$undefined","data-lead-continue-from":"$undefined","className":"action action--primary action--with-arrow","children":[["$","span",null,{"children":"Подобрать участок по сертификату"}],["$","span",null,{"className":"action__icon","aria-hidden":"$undefined","children":["$","img",null,{"src":"/udachny-poselok-preview/icons/arrow.svg","alt":"","width":24.513,"height":24.513}]}]]}]]}],["$","section",null,{"className":"shell mGHnLW_experience","aria-labelledby":"certificate-experience-title","children":[["$","div",null,{"className":"_7zdHnW_wrapper","data-accent":"red","data-inverse":"$undefined","data-stacked-on-tablet":"$undefined","data-reveal":true,"children":[["$","div",null,{"className":"_4YajOa_sectionLabel","children":"Опыт, которому доверяют семьи"}],["$","h2",null,{"id":"certificate-experience-title","className":"_4YajOa_heading _7zdHnW_heading","children":["С 2018 года помогаем",["$","br",null,{}],["$","em",null,{"children":"многодетным семьям"}]," "," приобретать землю"]}]]}],["$","div",null,{"className":"mGHnLW_experienceBody","children":[["$","div",null,{"className":"mGHnLW_experiencePhoto","children":["$","img",null,{"src":"/udachny-poselok-preview/images/certificate/family-lake.webp","alt":"Мама с детьми на прогулке у озера","width":1000,"height":1500,"loading":"lazy"}]}],["$","p",null,{"className":"mGHnLW_experienceCopy","children":"Мы знаем, сколько вопросов возникает при первой покупке земли. Объясняем последовательность действий, помогаем подготовить документы и сопровождаем сделку до регистрации собственности."}],["$","div",null,{"className":"mGHnLW_stat","children":[["$","strong",null,{"children":"1 000+"}],["$","p",null,{"children":"Семей уже получили нашу помощь в выборе и оформлении участка."}]]}]]}]]}],["$","section",null,{"className":"shell mGHnLW_steps","aria-labelledby":"certificate-steps-title","children":[["$","div",null,{"className":"_7zdHnW_wrapper","data-accent":"red","data-inverse":"$undefined","data-stacked-on-tablet":"$undefined","data-reveal":true,"children":[["$","div",null,{"className":"_4YajOa_sectionLabel","children":"Этапы покупки"}],["$","h2",null,{"id":"certificate-steps-title","className":"_4YajOa_heading _7zdHnW_heading","children":["Как проходит ",["$","em",null,{"children":"покупка"}]]}]]}],["$","ol",null,{"className":"mGHnLW_stepGrid","children":[["$","$1","Подбираем варианты и приглашаем на просмотр",{"children":[["$","li",null,{"className":"mGHnLW_step AldAXG_card","data-step":1,"data-reveal":true,"style":{"--card-reveal-order":0},"children":[["$","div",null,{"className":"mGHnLW_stepTop","children":["$L22","$L23"]}],"$L24"]}],false]}],"$L25","$L26","$L27","$L28"]}]]}],"$L29"]}],"$undefined","$L2a","$L2b","$undefined"]}]
+2c:T11a7,(() => {
+  const layer = document.getElementById('site-preloader');
+  const counter = layer?.querySelector('[data-preloader-counter]');
+  if (!layer || !counter || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const adminPath = layer.dataset.adminPath;
+  if (location.pathname === adminPath || location.pathname.startsWith(adminPath + '/')) return;
+
+  const navigation = performance.getEntriesByType('navigation')[0];
+  if (navigation?.type === 'back_forward') return;
+  if (navigation?.type === 'navigate' && document.referrer && new URL(document.referrer).origin === location.origin) return;
+  if (layer.dataset.repeat !== 'true') {
+    try {
+      const sessionKey = 'udachny-site-preloader-seen';
+      if (sessionStorage.getItem(sessionKey)) return;
+      sessionStorage.setItem(sessionKey, '1');
+    } catch {
+      // Storage may be disabled. Internal navigations still skip the curtain.
+    }
+  }
+
+  const minimumDuration = 2400;
+  const completedHold = 350;
+  const started = performance.now();
+  let previousFrame = started;
+  let lastReadinessCheck = -Infinity;
+  let readiness = 0;
+  let pageReady = false;
+  let progress = 0;
+  let completedAt = null;
+  let frame = 0;
+  let deadline = 0;
+  let removal = 0;
+  let last = 0;
+  let opening = false;
+
+  function showProgress(value) {
+    if (value <= last) return;
+    last = value;
+    counter.textContent = value + '%';
+  }
+
+  function measureReadiness() {
+    const parsed = document.readyState !== 'loading';
+    const images = Array.from(document.images).filter(image => image.loading !== 'lazy' && !layer.contains(image));
+    const imageRatio = images.length ? images.filter(image => image.complete).length / images.length : Number(parsed);
+    const fontsReady = parsed && document.fonts.status === 'loaded';
+    const loaded = document.readyState === 'complete';
+    pageReady = loaded && fontsReady;
+    // Browsers do not expose a reliable total download size for a page. Track
+    // document parsing, eager images, fonts and the load event instead.
+    readiness = Math.min(pageReady ? 100 : 95, 5 + 20 * Number(parsed) + 45 * imageRatio + 15 * Number(fontsReady) + 15 * Number(loaded));
+    if (pageReady) readiness = 100;
+  }
+  function syncViewport() { layer.style.setProperty('--preloader-width', innerWidth + 'px'); }
+  function blockScroll(event) { event.preventDefault(); }
+  function skipWithKeyboard(event) {
+    if (['Tab', 'Escape', 'Enter', ' ', 'ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End'].includes(event.key)) close();
+  }
+
+  function close() {
+    cancelAnimationFrame(frame);
+    clearTimeout(deadline);
+    clearTimeout(removal);
+    window.removeEventListener('keydown', skipWithKeyboard);
+    window.removeEventListener('pagehide', close);
+    window.removeEventListener('resize', syncViewport);
+    layer.removeEventListener('wheel', blockScroll);
+    layer.removeEventListener('touchmove', blockScroll);
+    layer.dataset.state = 'done';
+  }
+
+  function open() {
+    if (opening) return;
+    opening = true;
+    cancelAnimationFrame(frame);
+    clearTimeout(deadline);
+    layer.dataset.state = 'opening';
+    removal = setTimeout(close, 850);
+  }
+
+  function tick(now) {
+    const elapsed = now - started;
+    if (now - lastReadinessCheck >= 100) {
+      measureReadiness();
+      lastReadinessCheck = now;
+    }
+    const visualProgress = Math.min(100, elapsed / (minimumDuration - completedHold) * 100);
+    const target = Math.min(visualProgress, readiness);
+    // Smooth out resource completions and keep the visible counter monotonic.
+    progress = Math.max(progress, Math.min(target, progress + Math.min(100, now - previousFrame) * .075));
+    previousFrame = now;
+    showProgress(Math.min(last + 1, Math.floor(progress)));
+    if (last === 100 && pageReady && completedAt === null) completedAt = now;
+    if (completedAt !== null && now - completedAt >= completedHold && elapsed >= minimumDuration) open();
+    else frame = requestAnimationFrame(tick);
+  }
+
+  window.addEventListener('keydown', skipWithKeyboard);
+  window.addEventListener('pagehide', close, { once: true });
+  window.addEventListener('resize', syncViewport);
+  layer.addEventListener('wheel', blockScroll, { passive: false });
+  layer.addEventListener('touchmove', blockScroll, { passive: false });
+  layer.dataset.state = 'loading';
+  syncViewport();
+  // Even an unavailable resource must not keep the visitor on the curtain.
+  deadline = setTimeout(open, 6000);
+  frame = requestAnimationFrame(tick);
+})();17:[["$","div",null,{"id":"site-preloader","className":"YqY1ba_curtain","data-admin-path":"/udachny-poselok-preview/admin","data-repeat":"true","hidden":true,"aria-hidden":"true","suppressHydrationWarning":true,"children":[["$","div",null,{"className":"YqY1ba_brand","children":[["$","img",null,{"className":"YqY1ba_ring","src":"/udachny-poselok-preview/icons/preloader-ring.svg","width":264,"height":276,"alt":""}],["$","img",null,{"className":"YqY1ba_symbol","src":"/udachny-poselok-preview/icons/preloader-symbol.svg","width":91.8667,"height":106,"alt":""}]]}],["$","span",null,{"className":"YqY1ba_counter","data-preloader-counter":true,"suppressHydrationWarning":true,"children":"0%"}]]}],["$","script",null,{"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"$2c"}}]]
+2d:"InlineRequestForm"
+2e:I[99571,["$4","$1e"],"$2d"]
+2f:I[94202,["$4","$1e"],"PageMotion"]
+30:I[16200,["$4","$1e"],"SiteFooter"]
+22:["$","span",null,{"children":"01"}]
+23:["$","img",null,{"src":"/udachny-poselok-preview/images/certificate/step-dot.svg","width":16,"height":16,"alt":"","loading":"lazy"}]
+24:["$","h3",null,{"children":"Подбираем варианты и приглашаем на просмотр"}]
+25:["$","$1","Уточняем условия вашего сертификата и пожелания к участку",{"children":[["$","li",null,{"className":"mGHnLW_step AldAXG_card","data-step":2,"data-reveal":true,"style":{"--card-reveal-order":1},"children":[["$","div",null,{"className":"mGHnLW_stepTop","children":[["$","span",null,{"children":"02"}],["$","img",null,{"src":"/udachny-poselok-preview/images/certificate/step-dot.svg","width":16,"height":16,"alt":"","loading":"lazy"}]]}],["$","h3",null,{"children":"Уточняем условия вашего сертификата и пожелания к участку"}]]}],["$","li",null,{"className":"mGHnLW_emblemSlot","aria-hidden":"true","children":[["$","img",null,{"className":"mGHnLW_emblemMobile","src":"/udachny-poselok-preview/images/certificate/emblem.svg","alt":"","width":148,"height":170.769,"loading":"lazy"}],["$","img",null,{"className":"mGHnLW_emblemDesktop","src":"/udachny-poselok-preview/images/certificate/emblem-desktop.svg","alt":"","width":208,"height":240,"loading":"lazy"}],["$","img",null,{"className":"mGHnLW_emblemTablet","src":"/udachny-poselok-preview/images/certificate/emblem-desktop.svg","alt":"","width":208,"height":240,"loading":"lazy"}]]}]]}]
+26:["$","$1","Согласовываем стоимость и порядок расчётов",{"children":[["$","li",null,{"className":"mGHnLW_step AldAXG_card","data-step":3,"data-reveal":true,"style":{"--card-reveal-order":2},"children":[["$","div",null,{"className":"mGHnLW_stepTop","children":[["$","span",null,{"children":"03"}],["$","img",null,{"src":"/udachny-poselok-preview/images/certificate/step-dot.svg","width":16,"height":16,"alt":"","loading":"lazy"}]]}],["$","h3",null,{"children":"Согласовываем стоимость и порядок расчётов"}]]}],false]}]
+27:["$","$1","Помогаем подготовить документы и оформить участок",{"children":[["$","li",null,{"className":"mGHnLW_step AldAXG_card","data-step":4,"data-reveal":true,"style":{"--card-reveal-order":3},"children":[["$","div",null,{"className":"mGHnLW_stepTop","children":[["$","span",null,{"children":"04"}],["$","img",null,{"src":"/udachny-poselok-preview/images/certificate/step-dot.svg","width":16,"height":16,"alt":"","loading":"lazy"}]]}],["$","h3",null,{"children":"Помогаем подготовить документы и оформить участок"}]]}],false]}]
+28:["$","$1","Сопровождаем подготовку документов для использования сертификата",{"children":[["$","li",null,{"className":"mGHnLW_step AldAXG_card","data-step":5,"data-reveal":true,"style":{"--card-reveal-order":4},"children":[["$","div",null,{"className":"mGHnLW_stepTop","children":[["$","span",null,{"children":"05"}],["$","img",null,{"src":"/udachny-poselok-preview/images/certificate/step-dot.svg","width":16,"height":16,"alt":"","loading":"lazy"}]]}],["$","h3",null,{"children":"Сопровождаем подготовку документов для использования сертификата"}]]}],false]}]
+29:["$","section",null,{"className":"shell H7nU8q_section mGHnLW_consultation","id":"certificate-consultation","aria-labelledby":"certificate-consultation-title","children":["$","div",null,{"className":"H7nU8q_frame","data-variant":"$undefined","data-reveal":"$undefined","children":[["$","div",null,{"className":"H7nU8q_photo ","children":["$undefined",["$","img",null,{"alt":"Ключи от дома на фоне загородного участка","width":1536,"height":1024,"src":"/udachny-poselok-preview/images/certificate/house-keys.webp","loading":"lazy"}],"$undefined"]}],["$","div",null,{"className":"H7nU8q_panel ","children":[["$","div",null,{"className":"H7nU8q_intro","children":[["$","h2",null,{"id":"certificate-consultation-title","children":[["$","em",null,{"children":["Есть ",["$","br",null,{"className":"mGHnLW_mobileBreak"}],"сертификат?"]}]," "," Поможем сделать следующий шаг"]}],["$","p",null,{"children":"Расскажите о ваших планах — предложим подходящие участки и объясним, как проходит покупка в вашей ситуации."}]]}],["$","$L2e",null,{"definition":{"id":"land-certificate","name":"Консультация по земельному сертификату","requestType":"land-certificate"},"submitLabel":"Получить консультацию"}]]}]]}]}]
+2a:["$","$L2f",null,{"mainId":"certificate-main"}]
+2b:["$","$L30",null,{}]
+18:null
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+31:I[27201,["$4"],"IconMark"]
+d:null
+13:[["$","title","0",{"children":"Земельный сертификат — Удачный посёлок"}],["$","meta","1",{"name":"description","content":"Поможем подобрать участок в Ленинградской области, разобраться в порядке использования земельного сертификата и оформить землю в собственность."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Земельный сертификат — Удачный посёлок"}],["$","meta","4",{"property":"og:description","content":"Поможем подобрать участок в Ленинградской области, разобраться в порядке использования земельного сертификата и оформить землю в собственность."}],["$","meta","5",{"property":"og:url","content":"https://katysfreel.github.io/udachny-poselok-preview/pokupatelyam/zemelnyy-sertifikat/"}],["$","meta","6",{"property":"og:site_name","content":"Удачный посёлок"}],["$","meta","7",{"property":"og:locale","content":"ru_RU"}],["$","meta","8",{"property":"og:image","content":"https://katysfreel.github.io/udachny-poselok-preview/images/certificate/family-forest.webp"}],["$","meta","9",{"property":"og:image:alt","content":"Земельный сертификат — Удачный посёлок"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Земельный сертификат — Удачный посёлок"}],["$","meta","13",{"name":"twitter:description","content":"Поможем подобрать участок в Ленинградской области, разобраться в порядке использования земельного сертификата и оформить землю в собственность."}],["$","meta","14",{"name":"twitter:image","content":"https://katysfreel.github.io/udachny-poselok-preview/images/certificate/family-forest.webp"}],["$","meta","15",{"name":"twitter:image:alt","content":"Земельный сертификат — Удачный посёлок"}],["$","link","16",{"rel":"icon","href":"/udachny-poselok-preview/icon.svg?icon.3r-0sr-dpp9m1.svg","sizes":"any","type":"image/svg+xml"}],["$","$L31","17",{}]]

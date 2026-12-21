@@ -1,0 +1,160 @@
+1:"$Sreact.fragment"
+4:"/udachny-poselok-preview/_next/static/chunks/314jk5v79m6xr.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:I[97367,["$4"],"OutletBoundary"]
+c:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$4"],"$e"]
+11:"MetadataBoundary"
+12:I[97367,["$4"],"$11"]
+14:I[68027,["$4"],"default",1]
+:HL["/udachny-poselok-preview/_next/static/chunks/3w8sdftwwd0sc.css","style"]
+:HL["/udachny-poselok-preview/_next/static/chunks/2fg_qxybnx08d.css","style"]
+:HL["/udachny-poselok-preview/_next/static/chunks/07o4hw9jhfo90.css","style"]
+7:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$La",[["$","link","0",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/07o4hw9jhfo90.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/udachny-poselok-preview/_next/static/chunks/3av26wcs0hc6_.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/udachny-poselok-preview/_next/static/chunks/0p1noyokg4rnk.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/udachny-poselok-preview/_next/static/chunks/272igzfcgnnbn.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/udachny-poselok-preview/_next/static/chunks/0wbzaf7tq-xwh.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/udachny-poselok-preview/_next/static/chunks/218y1abg3icqh.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+8:[["children",{"s":{"n":"slug","t":"d","k":"severnyy-bereg","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q9"}]]
+3:[["children",{"s":"poselki","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+0:{"P":null,"c":["","poselki","severnyy-bereg",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/3w8sdftwwd0sc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/2fg_qxybnx08d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/udachny-poselok-preview/_next/static/chunks/314jk5v79m6xr.js","async":true,"nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[["$","link","0",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/3w8sdftwwd0sc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/2fg_qxybnx08d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ZqHo5LdLQqqarg9b1tbfu"}
+15:"/udachny-poselok-preview/_next/static/chunks/3av26wcs0hc6_.js"
+16:"/udachny-poselok-preview/_next/static/chunks/0p1noyokg4rnk.js"
+17:"/udachny-poselok-preview/_next/static/chunks/272igzfcgnnbn.js"
+18:"/udachny-poselok-preview/_next/static/chunks/0wbzaf7tq-xwh.js"
+19:"/udachny-poselok-preview/_next/static/chunks/218y1abg3icqh.js"
+1a:I[58627,["$4","$15","$16","$17","$18","$19"],"SettlementPage"]
+7:C
+a:["$","$L1a",null,{"data":{"slug":"severnyy-bereg","name":"Северный Берег","location":"Выборгский район","distance":"около 2 часов от КАД и 30 минут от Выборга","startingPrice":1330000,"description":"— место для загородного отдыха рядом с рекой Великой и Выборгским заливом. Здесь можно обустроить семейный дом и наслаждаться отдыхом у воды.","assets":"/images/settlements/severnyy-bereg","advantages":[{"title":"Река Великая по границе","description":"Водное окружение рядом с территорией посёлка.","image":"advantage-1"},{"title":"Залив в пешей доступности","description":"До Выборгского залива — около пятнадцати минут пешком.","image":"advantage-2"},{"title":"Пристань поблизости","description":"До пристани на реке можно дойти за несколько минут.","image":"advantage-3"},{"title":"Выборг в 30 минутах","description":"Городская инфраструктура доступна на автомобиле без поездки в Петербург.","image":"advantage-4"},{"title":"Дороги в посёлке","description":"Асфальтированная дорога до въезда и внутрипоселковые дороги шириной 6 метров.","image":"advantage-5"},{"title":"Общественная территория","description":"Выделен участок под общую зону отдыха.","image":"advantage-6"},{"title":"Электричество","description":"Подключение по прямому договору с Ленэнерго.","image":"advantage-7"}],"gallery":[{"image":"gallery-1","alt":"Северный Берег: фотография посёлка 1"},{"image":"gallery-2","alt":"Северный Берег: фотография посёлка 2"},{"image":"gallery-3","alt":"Северный Берег: фотография посёлка 3"},{"image":"gallery-4","alt":"Северный Берег: фотография посёлка 4"},{"image":"gallery-5","alt":"Северный Берег: фотография посёлка 5"},{"image":"gallery-6","alt":"Северный Берег: фотография посёлка 6"},{"image":"gallery-7","alt":"Северный Берег: фотография посёлка 7"},{"image":"gallery-8","alt":"Северный Берег: фотография посёлка 8"}],"plan":{"width":1840,"height":1000,"image":"plan-aerial","appearance":"aerial","imageExtension":"webp","plots":[{"id":"severnyy-bereg-2109","number":"2109","points":[[600.662,294.925],[591.223,327.597],[586.266,480],[701.447,446.44],[724.84,415.918],[677.482,270.057],[600.662,294.925]],"label":{"x":656,"y":375,"rotation":0,"fontSize":20},"status":"available","area":18.5,"price":3330000},{"id":"severnyy-bereg-2110","number":"2110","points":[[944.787,501.332],[944.779,501.332],[944.61,501.429],[944.417,501.485],[944.223,501.501],[887.732,501.501],[886.652,584.784],[1020.777,585.026],[1020.777,501.332],[944.787,501.332]],"label":{"x":954,"y":543,"rotation":0,"fontSize":20},"status":"available","area":10,"price":1330000},{"id":"severnyy-bereg-2111","number":"2111","points":[[1139.878,562.155],[1143.401,540.276],[1114.164,501.332],[1025.793,501.332],[1025.793,559.461],[1075.327,559.461],[1075.528,559.485],[1075.714,559.542],[1075.891,559.63],[1076.044,559.759],[1076.165,559.913],[1076.262,560.082],[1076.318,560.276],[1076.335,560.469],[1076.335,573.461],[1127.545,573.461],[1139.878,562.155]],"label":{"x":1085,"y":537,"rotation":0,"fontSize":20},"status":"sold"},{"id":"severnyy-bereg-2112","number":"2112","points":[[748.48,666.999],[829.823,666.999],[829.879,666.9],[830,666.756],[830.153,666.635],[830.331,666.551],[830.516,666.498],[830.717,666.476],[883.436,666.476],[884.524,588.501],[751.342,588.273],[748.48,666.999]],"label":{"x":816.5,"y":628,"rotation":0,"fontSize":20},"status":"available","area":10,"price":1330000},{"id":"severnyy-bereg-2113","number":"2113","points":[[991.121,666.475],[991.153,666.437],[991.306,666.316],[991.483,666.225],[991.669,666.172],[991.87,666.157],[1019.366,666.157],[1019.366,611.385],[1019.382,611.195],[1019.438,611.021],[1019.535,610.854],[1019.664,610.71],[1019.809,610.596],[1019.987,610.505],[1020.18,610.452],[1020.374,610.437],[1020.777,610.437],[1020.777,588.622],[886.611,588.395],[885.531,666.475],[991.121,666.475]],"label":{"x":953.5,"y":627,"rotation":0,"fontSize":20},"status":"available","area":10,"price":1330000},{"id":"severnyy-bereg-2115","number":"2115","points":[[745.895,747.783],[756.882,758.307],[828.817,758.307],[828.817,674.355],[748.41,674.355],[745.895,747.783]],"label":{"x":787.5,"y":716,"rotation":0,"fontSize":20},"status":"sold"},{"id":"severnyy-bereg-2116","number":"2116","points":[[833.727,756.137],[910.587,756.137],[910.587,672.436],[887.404,672.436],[887.339,672.556],[887.21,672.702],[887.057,672.831],[886.888,672.919],[886.695,672.976],[886.501,672.992],[833.727,672.992],[833.727,756.137]],"label":{"x":872,"y":714,"rotation":0,"fontSize":20},"status":"sold"},{"id":"severnyy-bereg-2117","number":"2117","points":[[996,756.137],[996,672.436],[914.277,672.436],[914.277,756.137],[996,756.137]],"label":{"x":955,"y":714,"rotation":0,"fontSize":20},"status":"sold"},{"id":"severnyy-bereg-2118","number":"2118","points":[[1054.5,927.501],[1137.752,671.848],[1115.77,702.09],[1115.722,702.146],[1087.727,735.59],[976,879.501],[977,928.001],[1054.5,927.501]],"label":{"x":1027.5,"y":879,"rotation":0,"fontSize":20},"status":"sold"},{"id":"severnyy-bereg-2119","number":"2119","points":[[973.487,788.514],[863.924,788.514],[859.668,927.362],[859.635,927.563],[859.579,927.756],[859.482,927.933],[859.426,928],[892.346,928],[981.693,811.953],[973.487,788.514]],"label":{"x":908,"y":837,"rotation":0,"fontSize":20},"status":"available","area":10,"price":1330000},{"id":"severnyy-bereg-2120","number":"2120","points":[[760.271,239],[681,270.454],[728.174,415.575],[749.082,431],[841,399.98],[760.271,239]],"label":{"x":755.5,"y":335,"rotation":0,"fontSize":20},"status":"available","area":15,"price":2730000},{"id":"severnyy-bereg-2121","number":"2121","points":[[777.087,788.16],[773,926.085],[854.809,926.278],[859,788.16],[777.087,788.16]],"label":{"x":816.5,"y":857,"rotation":0,"fontSize":20},"status":"sold"},{"id":"severnyy-bereg-2122","number":"2122","points":[[730.146,788],[684.663,836.301],[680.426,926.772],[768.094,926.993],[772,788],[730.146,788]],"label":{"x":726,"y":857,"rotation":0,"fontSize":20},"status":"available","area":10,"price":1330000},{"id":"severnyy-bereg-2123","number":"2123","points":[[680,839.323],[662.629,819],[575.441,819],[572,927.252],[676.5,927.252],[680,839.323]],"label":{"x":626,"y":873,"rotation":0,"fontSize":20},"status":"available","area":10,"price":1330000},{"id":"severnyy-bereg-2124","number":"2124","points":[[665.767,815],[714.914,771.59],[716.32,729],[578.812,729],[575.77,815],[665.767,815]],"label":{"x":646,"y":772,"rotation":0,"fontSize":20},"status":"sold"},{"id":"severnyy-bereg-2125","number":"2125","points":[[578.879,723],[716.387,723],[719.001,640],[581.666,640],[578.879,723]],"label":{"x":649,"y":682,"rotation":0,"fontSize":20},"status":"sold"},{"id":"severnyy-bereg-2126","number":"2126","points":[[722,555],[586.087,555],[583.316,634],[719.41,634],[722,555]],"label":{"x":652.5,"y":595,"rotation":0,"fontSize":20},"status":"sold"},{"id":"severnyy-bereg-2127","number":"2127","points":[[704.853,451],[589.106,484.561],[587,549],[721.371,549],[725,466.463],[704.853,451]],"label":{"x":656.5,"y":500,"rotation":0,"fontSize":20},"status":"available","area":10,"price":1330000},{"id":"severnyy-bereg-2131","number":"2131","points":[[934.9,368.548],[833.503,193.5],[762.422,236.234],[843.506,399.524],[934.9,368.548]],"label":{"x":846.5,"y":297,"rotation":0,"fontSize":20},"status":"available","area":15,"price":2730000},{"id":"severnyy-bereg-2133","number":"2133","points":[[1020,333.5],[881,165],[836,191.629],[937.129,368.25],[1020,333.5]],"label":{"x":924,"y":267,"rotation":0,"fontSize":20},"status":"available","area":15,"price":2730000},{"id":"severnyy-bereg-2135","number":"2135","points":[[754,495],[887.661,495],[887.677,494.992],[887.849,494.903],[888.038,494.846],[888.243,494.83],[945.585,494.83],[945.585,402.307],[766.069,461.978],[754.656,476.137],[754,495]],"label":{"x":872,"y":465,"rotation":0,"fontSize":20},"status":"sold"},{"id":"severnyy-bereg-2136-north","number":"2136","points":[[1012.572,378.693],[948.23,401.181],[948.23,495],[1108,495],[1027.631,383.472],[1012.572,378.693]],"label":{"x":1005.5,"y":461,"rotation":0,"fontSize":20},"status":"available","area":11.8,"price":1564000},{"id":"severnyy-bereg-2136-east","number":"2136","points":[[1076.738,610.401],[1076.643,610.581],[1076.524,610.737],[1076.375,610.868],[1076.201,610.958],[1076.02,611.015],[1075.822,611.04],[1027.951,611.04],[1027.951,670.583],[1027.935,670.788],[1027.88,670.977],[1027.786,671.157],[1027.667,671.313],[1027.517,671.436],[1027.344,671.534],[1027.162,671.592],[1026.965,671.608],[1000,671.608],[1000,756],[1032.014,756],[1117.666,652.187],[1127.039,608.966],[1118.163,599.686],[1076.808,599.686],[1076.808,610.015],[1076.793,610.212],[1076.738,610.401]],"label":{"x":1063.5,"y":678,"rotation":0,"fontSize":20},"status":"available","area":10.4,"price":1382000},{"id":"severnyy-bereg-2138","number":"2138","points":[[751.414,585.581],[884.112,585.823],[884.104,585.774],[885.225,501.5],[754.292,501.5],[751.414,585.581]],"label":{"x":818,"y":544,"rotation":0,"fontSize":20},"status":"sold"}],"overlays":[{"image":"plan-tag-5","x":1154,"y":368,"width":206,"height":48,"label":"Зона отдыха"},{"image":"plan-tag-6","x":1190,"y":449,"width":272,"height":48,"label":"Детская площадка"}]},"related":["istorii-severa","bereg-tigody","divnyy"],"surroundingsImage":"surroundings","heroTitleLines":["Северный","Берег"],"additionalPlans":"$undefined","videoUrl":"https://rutube.ru/video/8b30577571dc9933b988129df3585c18/"},"planAvailable":true}]
+1f:I[19130,["$4"],"CmsProvider"]
+:HL["/udachny-poselok-preview/fonts/Evolventa-Regular.woff","font",{"crossOrigin":"anonymous","type":"font/woff"}]
+:HL["/udachny-poselok-preview/fonts/manrope-cyrillic-wght-normal.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/udachny-poselok-preview/fonts/playfair-display-cyrillic-400-italic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+1b:T681,@font-face{font-family:"Evolventa";src:url("/udachny-poselok-preview/fonts/Evolventa-Regular.woff");font-style:normal;font-weight:400;font-display:swap;}@font-face{font-family:"Manrope Variable";src:url("/udachny-poselok-preview/fonts/manrope-cyrillic-wght-normal.woff2");font-style:normal;font-weight:200 800;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}@font-face{font-family:"Manrope Variable";src:url("/udachny-poselok-preview/fonts/manrope-latin-wght-normal.woff2");font-style:normal;font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face{font-family:"Playfair Display";src:url("/udachny-poselok-preview/fonts/playfair-display-cyrillic-400-italic.woff2");font-style:italic;font-weight:400;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}@font-face{font-family:"Playfair Display";src:url("/udachny-poselok-preview/fonts/playfair-display-latin-400-italic.woff2");font-style:italic;font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face{font-family:"Playfair Display";src:url("/udachny-poselok-preview/fonts/playfair-display-latin-500-italic.woff2");font-style:italic;font-weight:500;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}1c:["$","style",null,{"children":".hero .hero__background img, .hero .hero__content > *, .hero .hero__offers, [data-cover-motion] > :is(img, h1), [data-cover-motion] [data-cover-part] { animation: none !important; }"}]
+2:["$","html",null,{"lang":"ru","children":[["$","head",null,{"children":[[[["$","link","Evolventa-Regular.woff",{"rel":"preload","as":"font","href":"/udachny-poselok-preview/fonts/Evolventa-Regular.woff","crossOrigin":"anonymous","type":"font/woff"}],["$","link","manrope-cyrillic-wght-normal.woff2",{"rel":"preload","as":"font","href":"/udachny-poselok-preview/fonts/manrope-cyrillic-wght-normal.woff2","crossOrigin":"anonymous","type":"font/woff2"}],["$","link","playfair-display-cyrillic-400-italic.woff2",{"rel":"preload","as":"font","href":"/udachny-poselok-preview/fonts/playfair-display-cyrillic-400-italic.woff2","crossOrigin":"anonymous","type":"font/woff2"}]],["$","style",null,{"children":"$1b"}]],["$","noscript",null,{"children":"$1c"}]]}],["$","body",null,{"children":["$L1d","$L1e",null,["$","$L1f",null,{"values":{"data.housePages.project.uyutnyy.price":"2 810 000 ₽","data.housePages.project.uyutnyy.area":"48 м²","data.housePages.project.uyutnyy.features.2.value":"6 × 8 м","data.housePages.project.uyutnyy.dimensions":"6 × 8 м","data.housePages.project.smayl.price":"4 700 000 ₽","data.housePages.project.smayl.area":"66 м²","data.housePages.project.smayl.features.2.value":"9 × 6 м","data.housePages.project.smayl.dimensions":"9 × 6 м","data.housePages.project.panorama.price":"5 800 000 ₽","data.housePages.project.panorama.area":"91 м²","data.housePages.project.panorama.features.2.value":"7 × 13 м","data.housePages.project.panorama.dimensions":"7 × 13 м","data.housePages.project.bjerk.price":"7 500 000 ₽","data.housePages.project.bjerk.area":"112 м²","data.housePages.project.bjerk.features.2.value":"11 × 7,7 м","data.housePages.project.bjerk.dimensions":"11 × 7,7 м","data.housePages.project.family.price":"7 800 000 ₽","data.housePages.project.family.area":"107 м²","data.housePages.project.family.features.2.value":"11,2 × 8 м","data.housePages.project.family.dimensions":"11,2 × 8 м","data.housePages.project.simo.price":"10 100 000 ₽","data.housePages.project.simo.area":"127 м²","data.housePages.project.simo.features.2.value":"12,8 × 13 м","data.housePages.project.simo.dimensions":"12,8 × 13 м","data.housePages.project.resten.price":"5 400 000 ₽","data.housePages.project.resten.area":"87 м²","data.housePages.project.resten.features.2.value":"9 × 9,5 м","data.housePages.project.resten.dimensions":"9 × 9,5 м","data.housePages.ready.resten.price":"11 000 000 ₽","data.housePages.ready.resten.area":"87 м²","data.housePages.ready.resten.features.2.value":"9 × 9,5 м","data.housePages.ready.resten.dimensions":"9 × 9,5 м","data.housePages.ready.resten-2.price":"8 000 000 ₽","data.housePages.ready.resten-2.area":"87 м²","data.housePages.ready.resten-2.features.2.value":"9 × 9,5 м","data.housePages.ready.resten-2.dimensions":"9 × 9,5 м"},"children":"$L20"}]]}]]}]
+21:I[67189,["$4"],"FormSimulation"]
+22:I[69304,["$4"],"LeadTracking"]
+23:I[81888,["$4"],"CookieConsent"]
+24:"/udachny-poselok-preview/_next/static/chunks/2rzrrb1kcsn-a.js"
+25:I[48303,["$4","$24"],"SiteHeader"]
+:HL["/udachny-poselok-preview/images/not-found/meadow.webp","image",{"fetchPriority":"high"}]
+:HL["/udachny-poselok-preview/images/not-found/404.svg","image"]
+:HL["/udachny-poselok-preview/_next/static/chunks/1ac7zjs71bs3x.css","style"]
+:HL["/udachny-poselok-preview/icons/preloader-ring.svg","image"]
+:HL["/udachny-poselok-preview/icons/preloader-symbol.svg","image"]
+26:[["$","source",null,{"media":"(width < 768px)","srcSet":"/udachny-poselok-preview/images/about/seal-mobile.svg","width":165,"height":172}],["$","img",null,{"src":"/udachny-poselok-preview/images/not-found/seal.svg","width":255,"height":266,"alt":"","loading":"eager"}]]
+27:[["$","source",null,{"media":"(width < 768px)","srcSet":"/udachny-poselok-preview/icons/settlement-arrow-mobile.svg","width":18.3848,"height":18.3848}],["$","img",null,{"src":"/udachny-poselok-preview/icons/arrow.svg","alt":"","width":24.513,"height":24.513}]]
+20:["$","$L21",null,{"enabled":true,"children":["$","$L22",null,{"children":["$","$L23",null,{"counterId":"$undefined","roistatKey":"$undefined","preview":false,"cookiePreviewAvailable":false,"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"cover-header-page sxuMuG_page","children":[["$","$L25",null,{"coverId":"not-found-cover"}],["$","main",null,{"id":"not-found-cover","className":"sxuMuG_screen","children":[["$","img",null,{"className":"sxuMuG_background","src":"/udachny-poselok-preview/images/not-found/meadow.webp","alt":"","fetchPriority":"high"}],["$","div",null,{"className":"sxuMuG_composition","children":[["$","div",null,{"className":"sxuMuG_copy","children":[["$","h1",null,{"aria-label":"404 — Страница не найдена","data-motion":"entering","children":["$","img",null,{"src":"/udachny-poselok-preview/images/not-found/404.svg","width":370.915,"height":158.786,"alt":"404"}]}],["$","p",null,{"children":"Кажется, такой страницы не существует или адрес страницы набран неверно. Попробуйте ещё раз или перейдите на главную страницу сайта"}]]}],["$","a",null,{"aria-label":"На главную","href":"/udachny-poselok-preview/","className":"dW0-XG_link sxuMuG_homeLink","children":[["$","picture",null,{"className":"dW0-XG_seal","children":"$26"}],["$","span",null,{"className":"dW0-XG_content","children":[["$","span",null,{"className":"dW0-XG_label","children":[["$","span",null,{"className":"dW0-XG_desktopLabel","children":"На главную"}],["$","span",null,{"className":"dW0-XG_mobileLabel","children":"Подробнее"}]]}],["$","span",null,{"className":"action__icon","aria-hidden":true,"children":["$","picture",null,{"children":"$27"}]}]]}]]}]]}]]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/07o4hw9jhfo90.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/1ac7zjs71bs3x.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]
+28:T11a7,(() => {
+  const layer = document.getElementById('site-preloader');
+  const counter = layer?.querySelector('[data-preloader-counter]');
+  if (!layer || !counter || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const adminPath = layer.dataset.adminPath;
+  if (location.pathname === adminPath || location.pathname.startsWith(adminPath + '/')) return;
+
+  const navigation = performance.getEntriesByType('navigation')[0];
+  if (navigation?.type === 'back_forward') return;
+  if (navigation?.type === 'navigate' && document.referrer && new URL(document.referrer).origin === location.origin) return;
+  if (layer.dataset.repeat !== 'true') {
+    try {
+      const sessionKey = 'udachny-site-preloader-seen';
+      if (sessionStorage.getItem(sessionKey)) return;
+      sessionStorage.setItem(sessionKey, '1');
+    } catch {
+      // Storage may be disabled. Internal navigations still skip the curtain.
+    }
+  }
+
+  const minimumDuration = 2400;
+  const completedHold = 350;
+  const started = performance.now();
+  let previousFrame = started;
+  let lastReadinessCheck = -Infinity;
+  let readiness = 0;
+  let pageReady = false;
+  let progress = 0;
+  let completedAt = null;
+  let frame = 0;
+  let deadline = 0;
+  let removal = 0;
+  let last = 0;
+  let opening = false;
+
+  function showProgress(value) {
+    if (value <= last) return;
+    last = value;
+    counter.textContent = value + '%';
+  }
+
+  function measureReadiness() {
+    const parsed = document.readyState !== 'loading';
+    const images = Array.from(document.images).filter(image => image.loading !== 'lazy' && !layer.contains(image));
+    const imageRatio = images.length ? images.filter(image => image.complete).length / images.length : Number(parsed);
+    const fontsReady = parsed && document.fonts.status === 'loaded';
+    const loaded = document.readyState === 'complete';
+    pageReady = loaded && fontsReady;
+    // Browsers do not expose a reliable total download size for a page. Track
+    // document parsing, eager images, fonts and the load event instead.
+    readiness = Math.min(pageReady ? 100 : 95, 5 + 20 * Number(parsed) + 45 * imageRatio + 15 * Number(fontsReady) + 15 * Number(loaded));
+    if (pageReady) readiness = 100;
+  }
+  function syncViewport() { layer.style.setProperty('--preloader-width', innerWidth + 'px'); }
+  function blockScroll(event) { event.preventDefault(); }
+  function skipWithKeyboard(event) {
+    if (['Tab', 'Escape', 'Enter', ' ', 'ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End'].includes(event.key)) close();
+  }
+
+  function close() {
+    cancelAnimationFrame(frame);
+    clearTimeout(deadline);
+    clearTimeout(removal);
+    window.removeEventListener('keydown', skipWithKeyboard);
+    window.removeEventListener('pagehide', close);
+    window.removeEventListener('resize', syncViewport);
+    layer.removeEventListener('wheel', blockScroll);
+    layer.removeEventListener('touchmove', blockScroll);
+    layer.dataset.state = 'done';
+  }
+
+  function open() {
+    if (opening) return;
+    opening = true;
+    cancelAnimationFrame(frame);
+    clearTimeout(deadline);
+    layer.dataset.state = 'opening';
+    removal = setTimeout(close, 850);
+  }
+
+  function tick(now) {
+    const elapsed = now - started;
+    if (now - lastReadinessCheck >= 100) {
+      measureReadiness();
+      lastReadinessCheck = now;
+    }
+    const visualProgress = Math.min(100, elapsed / (minimumDuration - completedHold) * 100);
+    const target = Math.min(visualProgress, readiness);
+    // Smooth out resource completions and keep the visible counter monotonic.
+    progress = Math.max(progress, Math.min(target, progress + Math.min(100, now - previousFrame) * .075));
+    previousFrame = now;
+    showProgress(Math.min(last + 1, Math.floor(progress)));
+    if (last === 100 && pageReady && completedAt === null) completedAt = now;
+    if (completedAt !== null && now - completedAt >= completedHold && elapsed >= minimumDuration) open();
+    else frame = requestAnimationFrame(tick);
+  }
+
+  window.addEventListener('keydown', skipWithKeyboard);
+  window.addEventListener('pagehide', close, { once: true });
+  window.addEventListener('resize', syncViewport);
+  layer.addEventListener('wheel', blockScroll, { passive: false });
+  layer.addEventListener('touchmove', blockScroll, { passive: false });
+  layer.dataset.state = 'loading';
+  syncViewport();
+  // Even an unavailable resource must not keep the visitor on the curtain.
+  deadline = setTimeout(open, 6000);
+  frame = requestAnimationFrame(tick);
+})();1d:[["$","div",null,{"id":"site-preloader","className":"YqY1ba_curtain","data-admin-path":"/udachny-poselok-preview/admin","data-repeat":"true","hidden":true,"aria-hidden":"true","suppressHydrationWarning":true,"children":[["$","div",null,{"className":"YqY1ba_brand","children":[["$","img",null,{"className":"YqY1ba_ring","src":"/udachny-poselok-preview/icons/preloader-ring.svg","width":264,"height":276,"alt":""}],["$","img",null,{"className":"YqY1ba_symbol","src":"/udachny-poselok-preview/icons/preloader-symbol.svg","width":91.8667,"height":106,"alt":""}]]}],["$","span",null,{"className":"YqY1ba_counter","data-preloader-counter":true,"suppressHydrationWarning":true,"children":"0%"}]]}],["$","script",null,{"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"$28"}}]]
+1e:null
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+29:I[27201,["$4"],"IconMark"]
+d:null
+13:[["$","title","0",{"children":"Северный Берег — земельные участки | Удачный посёлок"}],["$","meta","1",{"name":"description","content":"Участки в посёлке «Северный Берег» от 1 330 000 ₽. Выборгский район, около 2 часов от КАД и 30 минут от Выборга. Генплан, фотографии и запись на просмотр."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Северный Берег — земельные участки | Удачный посёлок"}],["$","meta","4",{"property":"og:description","content":"Участки в посёлке «Северный Берег» от 1 330 000 ₽. Выборгский район, около 2 часов от КАД и 30 минут от Выборга. Генплан, фотографии и запись на просмотр."}],["$","meta","5",{"property":"og:url","content":"https://katysfreel.github.io/udachny-poselok-preview/poselki/severnyy-bereg/"}],["$","meta","6",{"property":"og:site_name","content":"Удачный посёлок"}],["$","meta","7",{"property":"og:locale","content":"ru_RU"}],["$","meta","8",{"property":"og:image","content":"https://katysfreel.github.io/udachny-poselok-preview/images/settlements/severnyy-bereg/hero.webp"}],["$","meta","9",{"property":"og:image:alt","content":"Посёлок Северный Берег с высоты"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Северный Берег — земельные участки | Удачный посёлок"}],["$","meta","13",{"name":"twitter:description","content":"Участки в посёлке «Северный Берег» от 1 330 000 ₽. Выборгский район, около 2 часов от КАД и 30 минут от Выборга. Генплан, фотографии и запись на просмотр."}],["$","meta","14",{"name":"twitter:image","content":"https://katysfreel.github.io/udachny-poselok-preview/images/settlements/severnyy-bereg/hero.webp"}],["$","meta","15",{"name":"twitter:image:alt","content":"Посёлок Северный Берег с высоты"}],["$","link","16",{"rel":"icon","href":"/udachny-poselok-preview/icon.svg?icon.3r-0sr-dpp9m1.svg","sizes":"any","type":"image/svg+xml"}],["$","$L29","17",{}]]
