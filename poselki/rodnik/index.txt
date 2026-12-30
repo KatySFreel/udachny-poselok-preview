@@ -1,0 +1,160 @@
+1:"$Sreact.fragment"
+4:"/udachny-poselok-preview/_next/static/chunks/1ov0ndpz97pls.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:I[97367,["$4"],"OutletBoundary"]
+c:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$4"],"$e"]
+11:"MetadataBoundary"
+12:I[97367,["$4"],"$11"]
+14:I[68027,["$4"],"default",1]
+:HL["/udachny-poselok-preview/_next/static/chunks/23tjfa-5o4y0s.css","style"]
+:HL["/udachny-poselok-preview/_next/static/chunks/2fg_qxybnx08d.css","style"]
+:HL["/udachny-poselok-preview/_next/static/chunks/1gj9vmsdt4pjk.css","style"]
+7:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$La",[["$","link","0",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/1gj9vmsdt4pjk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/udachny-poselok-preview/_next/static/chunks/2sl7gadcddmbk.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/udachny-poselok-preview/_next/static/chunks/0p1noyokg4rnk.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/udachny-poselok-preview/_next/static/chunks/29dlgiamo_hxp.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/udachny-poselok-preview/_next/static/chunks/2rpjtyj2vuwl6.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/udachny-poselok-preview/_next/static/chunks/1qs4fp7x-ps-h.js","async":true,"nonce":"$undefined"}]],["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+8:[["children",{"s":{"n":"slug","t":"d","k":"rodnik","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q9"}]]
+3:[["children",{"s":"poselki","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+0:{"P":null,"c":["","poselki","rodnik",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/23tjfa-5o4y0s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/2fg_qxybnx08d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/udachny-poselok-preview/_next/static/chunks/1ov0ndpz97pls.js","async":true,"nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[["$","link","0",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/23tjfa-5o4y0s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/2fg_qxybnx08d.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"0vUGBntQ1DshbgQbm2ZTD"}
+15:"/udachny-poselok-preview/_next/static/chunks/2sl7gadcddmbk.js"
+16:"/udachny-poselok-preview/_next/static/chunks/0p1noyokg4rnk.js"
+17:"/udachny-poselok-preview/_next/static/chunks/29dlgiamo_hxp.js"
+18:"/udachny-poselok-preview/_next/static/chunks/2rpjtyj2vuwl6.js"
+19:"/udachny-poselok-preview/_next/static/chunks/1qs4fp7x-ps-h.js"
+1a:I[58627,["$4","$15","$16","$17","$18","$19"],"SettlementPage"]
+7:C
+a:["$","$L1a",null,{"data":{"slug":"rodnik","name":"Родник","kind":"СНТ","location":"Всеволожский район","mobileLocation":"Всеволожский р-н","distance":"20 минут от Санкт-Петербурга","startingPrice":1730000,"description":"«Родник» — место для комфортной загородной жизни недалеко от Петербурга. Близость к природе, удобное расположение и доступность всей необходимой инфраструктуры создают условия для семейной жизни и отдыха за городом.","assets":"/images/settlements/rodnik","advantages":[{"title":"Водоснабжение у каждого участка","description":"В посёлке уже пробурена общая скважина. После установки оборудования к каждому участку подведут водопровод.","image":"advantage-1"},{"title":"Готовые дороги внутри посёлка","description":"К участкам уже можно подъехать на автомобиле и доставить материалы для строительства будущего дома","image":"advantage-2"},{"title":"Остановка в 5 минутах пешком","description":"Рядом с посёлком находится автобусная остановка «Горка Осельки». До Петербурга также можно добраться на электричке со станций Пери и Лесколово.","image":"advantage-3"},{"title":"Всё необходимое для семьи — в 4–7 минутах","description":"В соседних Осельках и Лесколово есть школа, амбулатории, супермаркеты, торговые центры, отделения банков и пункты выдачи заказов","image":"advantage-4"},{"title":"Кавголовское озеро в 6 км","description":"Можно проводить выходные у воды, устраивать семейные пикники и выбираться на вечерние прогулки","image":"advantage-5"},{"title":"Электричество — 15 кВт на участок","description":"Предусмотрено подключение к сетям «Ленэнерго». Часть опор линии электропередачи уже установлена.","image":"advantage-6"}],"gallery":[{"image":"gallery-1","alt":"Въезд в посёлок"},{"image":"gallery-2","alt":"Экскурсия по посёлку"},{"image":"gallery-3","alt":"Лес рядом с посёлком"},{"image":"gallery-4","alt":"Природа Родника"},{"image":"gallery-5","alt":"Дорога внутри посёлка"}],"plan":{"width":1840,"height":1000,"image":"plan-aerial","appearance":"aerial","plots":[{"id":"rodnik-8420","number":"8420","points":[[1039.873,413.214],[948.011,378.938],[873.578,455.34],[957.673,496.516]],"status":"available","label":{"x":956.008,"y":434.733,"fontSize":20},"area":6.2,"price":1775000},{"id":"rodnik-8422","number":"8422","points":[[854.145,343.914],[787.593,413.237],[871.692,454.415],[945.968,378.174]],"status":"available","label":{"x":865.133,"y":396.197,"fontSize":20},"area":6,"price":1730000},{"id":"rodnik-8423","number":"8423","points":[[930.429,264.453],[855.656,342.343],[947.495,376.609],[1025.963,296.062]],"status":"available","label":{"x":939.734,"y":318.41,"fontSize":20},"area":6.1,"price":1750000},{"id":"rodnik-8421","number":"8421","points":[[1123.598,328.367],[1028.07,296.76],[949.539,377.373],[1041.414,411.654]],"status":"available","label":{"x":1035.992,"y":352.081,"fontSize":20},"area":6,"price":1730000},{"id":"rodnik-8402","number":"8402","points":[[483.132,505.89],[592.604,558.926],[654.748,494.133],[535.803,439.101]],"status":"available","label":{"x":567.664,"y":497.752,"fontSize":20},"area":7.6,"price":2030000},{"id":"rodnik-8403","number":"8403","points":[[576.45,387.561],[537.078,437.487],[656.213,492.607],[720.267,425.822],[590.922,367.108]],"status":"available","label":{"x":626.828,"y":428.986,"fontSize":20},"area":8.8,"price":2345000},{"id":"rodnik-9020","number":"9020","points":[[1163.062,765.134],[1244.199,683.542],[1148.664,636.898],[1066.437,720.963]],"status":"available","label":{"x":1154.969,"y":699.975,"fontSize":20},"area":7.2,"price":2070000},{"id":"rodnik-9021","number":"9021","points":[[1146.776,635.973],[1067.599,597.318],[986.601,684.47],[1064.509,720.079]],"status":"available","label":{"x":1066.492,"y":657.638,"fontSize":20},"area":6,"price":1730000},{"id":"rodnik-9022","number":"9022","points":[[1065.716,596.401],[987.18,558.061],[903.836,646.639],[984.679,683.594]],"status":"available","label":{"x":985.672,"y":619.677,"fontSize":20},"area":6.1,"price":1755000},{"id":"rodnik-8397","number":"8397","points":[[651.732,856.456],[749.046,855.658],[791.644,791.317],[694.371,748.205],[636.32,843.172]],"status":"available","label":{"x":713.984,"y":810.722,"fontSize":20},"area":8.6,"price":2190000},{"id":"rodnik-u12","number":"У12","points":[[1111.205,817.296],[1161.562,766.646],[1064.954,722.483],[973.812,815.656]],"status":"sold","label":{"x":1078.688,"y":781.851,"fontSize":20}},{"id":"rodnik-u11","number":"У11","points":[[935.604,815.203],[971.044,815.623],[1063.018,721.599],[985.162,686.013],[886.562,792.1]],"status":"sold","label":{"x":974.492,"y":753.615,"fontSize":20}},{"id":"rodnik-u10","number":"У10","points":[[803.703,753.065],[884.666,791.206],[983.249,685.137],[902.393,648.176]],"status":"sold","label":{"x":892.969,"y":718.011,"fontSize":20}},{"id":"rodnik-u9","number":"У9","points":[[723.234,715.156],[801.795,752.169],[900.468,647.299],[823.316,612.031]],"status":"sold","label":{"x":811.531,"y":680.423,"fontSize":20}},{"id":"rodnik-u8","number":"У8","points":[[646.5,679.004],[721.328,714.255],[821.392,611.149],[745.078,576.265]],"status":"sold","label":{"x":734.203,"y":643.6,"fontSize":20}},{"id":"rodnik-u7","number":"У7","points":[[666.85,540.507],[569.757,642.853],[644.589,678.105],[743.149,575.384]],"status":"sold","label":{"x":656.219,"y":607.646,"fontSize":20}},{"id":"rodnik-u13","number":"У13","points":[[756.873,445.615],[668.304,538.973],[744.615,573.855],[832.319,482.45]],"status":"sold","label":{"x":750.484,"y":508.601,"fontSize":20}},{"id":"rodnik-u14","number":"У14","points":[[909.644,520.205],[834.204,483.372],[746.539,574.736],[822.865,609.626]],"status":"sold","label":{"x":828.273,"y":545.364,"fontSize":20}},{"id":"rodnik-u15","number":"У15","points":[[985.3,557.142],[911.536,521.129],[824.797,610.508],[901.917,645.761]],"status":"sold","label":{"x":906.109,"y":582.259,"fontSize":20}},{"id":"rodnik-u16","number":"У16","points":[[1039.318,536.493],[1128.632,446.331],[1041.929,413.98],[959.57,497.444]],"status":"sold","label":{"x":1042.43,"y":472.275,"fontSize":20}},{"id":"rodnik-u18","number":"У18","points":[[1200.469,485.985],[1130.606,447.177],[1041.211,537.421],[1116.754,574.407]],"status":"sold","label":{"x":1121.797,"y":509.902,"fontSize":20}},{"id":"rodnik-8115","number":"8115","points":[[1198.169,614.27],[1277.509,528.83],[1202.278,486.988],[1118.64,575.328]],"status":"sold","label":{"x":1198.805,"y":549.819,"fontSize":20}},{"id":"rodnik-8114","number":"8114","points":[[1278.259,653.488],[1359.249,574.283],[1279.309,529.831],[1200.047,615.189]],"status":"sold","label":{"x":1279.375,"y":591.109,"fontSize":20}},{"id":"rodnik-8117","number":"8117","points":[[1360.729,572.824],[1430.369,504.718],[1358.849,444.181],[1280.709,528.321]],"status":"sold","label":{"x":1356.93,"y":509.904,"fontSize":20}},{"id":"rodnik-8116","number":"8116","points":[[1357.319,442.888],[1294.429,389.657],[1203.695,485.489],[1278.909,527.321]],"status":"sold","label":{"x":1282.719,"y":459.416,"fontSize":20}},{"id":"rodnik-u19","number":"У19","points":[[1292.899,388.363],[1285.169,381.826],[1217.519,359.443],[1132.07,445.701],[1201.89,484.486]],"status":"sold","label":{"x":1213.633,"y":417.95,"fontSize":20}},{"id":"rodnik-u17","number":"У17","points":[[1215.4,358.741],[1125.716,329.068],[1043.468,412.42],[1130.176,444.772]],"status":"sold","label":{"x":1128.953,"y":384.815,"fontSize":20}},{"id":"rodnik-u6","number":"У6","points":[[663.561,142.652],[637.029,174.271],[636.921,176.083],[853.769,286.634],[913.864,223.976]],"status":"sold","label":{"x":788.117,"y":213.894,"fontSize":20}},{"id":"rodnik-u5","number":"У5","points":[[633.586,231.945],[673.242,249.53],[663.343,267.007],[683.119,281.25],[686.214,299.586],[789.203,353.95],[852.321,288.142],[636.789,178.262]],"status":"sold","label":{"x":734.328,"y":269.246,"fontSize":20}},{"id":"rodnik-u4","number":"У4","points":[[685.655,301.552],[670.116,325.655],[637.524,301.246],[592.101,365.446],[721.738,424.292],[787.764,355.452]],"status":"sold","label":{"x":689.523,"y":359.488,"fontSize":20}},{"id":"rodnik-8401","number":"8401","points":[[399.906,562.446],[529.621,624.594],[591.149,560.443],[481.141,507.147],[434.027,484.322]],"status":"sold","label":{"x":489.359,"y":555.256,"fontSize":20}},{"id":"rodnik-8396","number":"8396","points":[[533.749,677.011],[492.421,719.141],[634.782,841.849],[692.524,747.388]],"status":"sold","label":{"x":596.359,"y":744.457,"fontSize":20}},{"id":"rodnik-u1","number":"У1","points":[[274.724,484.59],[220.359,565.523],[287.464,601.284],[361.613,545.757],[371.718,522.259],[351.62,512.291],[375.565,457.629],[323.489,432.381]],"status":"sold","label":{"x":305.305,"y":519.328,"fontSize":20}},{"id":"rodnik-u2","number":"У2","points":[[438.822,350.131],[432.5,360.13],[405.959,344.093],[324.921,430.851],[377.297,456.243],[404.919,468.83],[490.776,364.51]],"status":"sold","label":{"x":406.406,"y":402.36,"fontSize":20}},{"id":"rodnik-u3","number":"У3","points":[[573.931,387.525],[492.88,365.094],[406.797,469.689],[433.953,482.064],[481.29,504.997],[534.722,437.243]],"status":"sold","label":{"x":489.219,"y":430.842,"fontSize":20}},{"id":"rodnik-u21","number":"У21","points":[[1328.569,659.739],[1462.359,685.005],[1503.449,634.046],[1411.369,578.321]],"status":"sold","label":{"x":1425.648,"y":639.527,"fontSize":20}},{"id":"rodnik-u20","number":"У20","points":[[1563.209,559.908],[1490.079,500.913],[1412.839,576.874],[1504.709,632.476]],"status":"sold","label":{"x":1491.125,"y":566.115,"fontSize":20}},{"id":"rodnik-7754","number":"7754","points":[[1586.339,708.424],[1619.979,605.711],[1564.769,561.164],[1505.719,634.411],[1464.589,685.426],[1497.969,691.731]],"status":"sold","label":{"x":1555.664,"y":643.428,"fontSize":20}},{"id":"rodnik-8389","number":"8389","points":[[1541.149,846.372],[1585.709,710.341],[1498.589,693.884],[1487.809,754.608],[1473.079,837.575]],"status":"sold","label":{"x":1524.688,"y":767.483,"fontSize":20}},{"id":"rodnik-8390","number":"8390","points":[[1336.529,819.933],[1471.089,837.319],[1485.659,755.226],[1426.339,743.623],[1430.279,718.621],[1376.929,708.699],[1344.089,799.147]],"status":"sold","label":{"x":1418.156,"y":783.511,"fontSize":20}},{"id":"rodnik-u22","number":"У22","points":[[1374.939,708.328],[1293.049,693.087],[1215.593,771.659],[1342.499,797.653]],"status":"sold","label":{"x":1309.172,"y":744.304,"fontSize":20}},{"id":"rodnik-u23","number":"У23","points":[[1151.39,836.784],[1241.259,855.879],[1322.409,856.905],[1334.219,820.44],[1341.809,799.553],[1213.917,773.358]],"status":"sold","label":{"x":1258.508,"y":818.166,"fontSize":20}}]},"related":["severnyy-bereg","bereg-tigody","istorii-severa"],"videoUrl":"https://rutube.ru/video/5ef280d2b82337016244c2435e4505da/","additionalPlans":"$undefined"},"planAvailable":true}]
+1f:I[19130,["$4"],"CmsProvider"]
+:HL["/udachny-poselok-preview/fonts/Evolventa-Regular.woff","font",{"crossOrigin":"anonymous","type":"font/woff"}]
+:HL["/udachny-poselok-preview/fonts/manrope-cyrillic-wght-normal.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/udachny-poselok-preview/fonts/playfair-display-cyrillic-400-italic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+1b:T681,@font-face{font-family:"Evolventa";src:url("/udachny-poselok-preview/fonts/Evolventa-Regular.woff");font-style:normal;font-weight:400;font-display:swap;}@font-face{font-family:"Manrope Variable";src:url("/udachny-poselok-preview/fonts/manrope-cyrillic-wght-normal.woff2");font-style:normal;font-weight:200 800;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}@font-face{font-family:"Manrope Variable";src:url("/udachny-poselok-preview/fonts/manrope-latin-wght-normal.woff2");font-style:normal;font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face{font-family:"Playfair Display";src:url("/udachny-poselok-preview/fonts/playfair-display-cyrillic-400-italic.woff2");font-style:italic;font-weight:400;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;}@font-face{font-family:"Playfair Display";src:url("/udachny-poselok-preview/fonts/playfair-display-latin-400-italic.woff2");font-style:italic;font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}@font-face{font-family:"Playfair Display";src:url("/udachny-poselok-preview/fonts/playfair-display-latin-500-italic.woff2");font-style:italic;font-weight:500;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;}1c:["$","style",null,{"children":".hero .hero__background img, .hero .hero__content > *, .hero .hero__offers, [data-cover-motion] > :is(img, h1), [data-cover-motion] [data-cover-part] { animation: none !important; }"}]
+2:["$","html",null,{"lang":"ru","children":[["$","head",null,{"children":[[[["$","link","Evolventa-Regular.woff",{"rel":"preload","as":"font","href":"/udachny-poselok-preview/fonts/Evolventa-Regular.woff","crossOrigin":"anonymous","type":"font/woff"}],["$","link","manrope-cyrillic-wght-normal.woff2",{"rel":"preload","as":"font","href":"/udachny-poselok-preview/fonts/manrope-cyrillic-wght-normal.woff2","crossOrigin":"anonymous","type":"font/woff2"}],["$","link","playfair-display-cyrillic-400-italic.woff2",{"rel":"preload","as":"font","href":"/udachny-poselok-preview/fonts/playfair-display-cyrillic-400-italic.woff2","crossOrigin":"anonymous","type":"font/woff2"}]],["$","style",null,{"children":"$1b"}]],["$","noscript",null,{"children":"$1c"}]]}],["$","body",null,{"children":["$L1d","$L1e",null,["$","$L1f",null,{"values":{"data.housePages.project.uyutnyy.price":"2 810 000 ₽","data.housePages.project.uyutnyy.area":"48 м²","data.housePages.project.uyutnyy.features.2.value":"6 × 8 м","data.housePages.project.uyutnyy.dimensions":"6 × 8 м","data.housePages.project.smayl.price":"4 700 000 ₽","data.housePages.project.smayl.area":"66 м²","data.housePages.project.smayl.features.2.value":"9 × 6 м","data.housePages.project.smayl.dimensions":"9 × 6 м","data.housePages.project.panorama.price":"5 800 000 ₽","data.housePages.project.panorama.area":"91 м²","data.housePages.project.panorama.features.2.value":"7 × 13 м","data.housePages.project.panorama.dimensions":"7 × 13 м","data.housePages.project.bjerk.price":"7 500 000 ₽","data.housePages.project.bjerk.area":"112 м²","data.housePages.project.bjerk.features.2.value":"11 × 7,7 м","data.housePages.project.bjerk.dimensions":"11 × 7,7 м","data.housePages.project.family.price":"7 800 000 ₽","data.housePages.project.family.area":"107 м²","data.housePages.project.family.features.2.value":"11,2 × 8 м","data.housePages.project.family.dimensions":"11,2 × 8 м","data.housePages.project.simo.price":"10 100 000 ₽","data.housePages.project.simo.area":"127 м²","data.housePages.project.simo.features.2.value":"12,8 × 13 м","data.housePages.project.simo.dimensions":"12,8 × 13 м","data.housePages.project.resten.price":"5 400 000 ₽","data.housePages.project.resten.area":"87 м²","data.housePages.project.resten.features.2.value":"9 × 9,5 м","data.housePages.project.resten.dimensions":"9 × 9,5 м","data.housePages.ready.resten.price":"11 000 000 ₽","data.housePages.ready.resten.area":"87 м²","data.housePages.ready.resten.features.2.value":"9 × 9,5 м","data.housePages.ready.resten.dimensions":"9 × 9,5 м","data.housePages.ready.resten-2.price":"8 000 000 ₽","data.housePages.ready.resten-2.area":"87 м²","data.housePages.ready.resten-2.features.2.value":"9 × 9,5 м","data.housePages.ready.resten-2.dimensions":"9 × 9,5 м"},"children":"$L20"}]]}]]}]
+21:I[67189,["$4"],"FormSimulation"]
+22:I[69304,["$4"],"LeadTracking"]
+23:I[81888,["$4"],"CookieConsent"]
+24:"/udachny-poselok-preview/_next/static/chunks/30d5snskv_3_k.js"
+25:I[48303,["$4","$24"],"SiteHeader"]
+:HL["/udachny-poselok-preview/images/not-found/meadow.webp","image",{"fetchPriority":"high"}]
+:HL["/udachny-poselok-preview/images/not-found/404.svg","image"]
+:HL["/udachny-poselok-preview/_next/static/chunks/1ac7zjs71bs3x.css","style"]
+:HL["/udachny-poselok-preview/icons/preloader-ring.svg","image"]
+:HL["/udachny-poselok-preview/icons/preloader-symbol.svg","image"]
+26:[["$","source",null,{"media":"(width < 768px)","srcSet":"/udachny-poselok-preview/images/about/seal-mobile.svg","width":165,"height":172}],["$","img",null,{"src":"/udachny-poselok-preview/images/not-found/seal.svg","width":255,"height":266,"alt":"","loading":"eager"}]]
+27:[["$","source",null,{"media":"(width < 768px)","srcSet":"/udachny-poselok-preview/icons/settlement-arrow-mobile.svg","width":18.3848,"height":18.3848}],["$","img",null,{"src":"/udachny-poselok-preview/icons/arrow.svg","alt":"","width":24.513,"height":24.513}]]
+20:["$","$L21",null,{"enabled":true,"children":["$","$L22",null,{"children":["$","$L23",null,{"counterId":"$undefined","roistatKey":"$undefined","preview":false,"cookiePreviewAvailable":false,"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"cover-header-page sxuMuG_page","children":[["$","$L25",null,{"coverId":"not-found-cover"}],["$","main",null,{"id":"not-found-cover","className":"sxuMuG_screen","children":[["$","img",null,{"className":"sxuMuG_background","src":"/udachny-poselok-preview/images/not-found/meadow.webp","alt":"","fetchPriority":"high"}],["$","div",null,{"className":"sxuMuG_composition","children":[["$","div",null,{"className":"sxuMuG_copy","children":[["$","h1",null,{"aria-label":"404 — Страница не найдена","data-motion":"entering","children":["$","img",null,{"src":"/udachny-poselok-preview/images/not-found/404.svg","width":370.915,"height":158.786,"alt":"404"}]}],["$","p",null,{"children":"Кажется, такой страницы не существует или адрес страницы набран неверно. Попробуйте ещё раз или перейдите на главную страницу сайта"}]]}],["$","a",null,{"aria-label":"На главную","href":"/udachny-poselok-preview/","className":"dW0-XG_link sxuMuG_homeLink","children":[["$","picture",null,{"className":"dW0-XG_seal","children":"$26"}],["$","span",null,{"className":"dW0-XG_content","children":[["$","span",null,{"className":"dW0-XG_label","children":[["$","span",null,{"className":"dW0-XG_desktopLabel","children":"На главную"}],["$","span",null,{"className":"dW0-XG_mobileLabel","children":"Подробнее"}]]}],["$","span",null,{"className":"action__icon","aria-hidden":true,"children":["$","picture",null,{"children":"$27"}]}]]}]]}]]}]]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/1gj9vmsdt4pjk.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/1ac7zjs71bs3x.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]
+28:T11a7,(() => {
+  const layer = document.getElementById('site-preloader');
+  const counter = layer?.querySelector('[data-preloader-counter]');
+  if (!layer || !counter || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  const adminPath = layer.dataset.adminPath;
+  if (location.pathname === adminPath || location.pathname.startsWith(adminPath + '/')) return;
+
+  const navigation = performance.getEntriesByType('navigation')[0];
+  if (navigation?.type === 'back_forward') return;
+  if (navigation?.type === 'navigate' && document.referrer && new URL(document.referrer).origin === location.origin) return;
+  if (layer.dataset.repeat !== 'true') {
+    try {
+      const sessionKey = 'udachny-site-preloader-seen';
+      if (sessionStorage.getItem(sessionKey)) return;
+      sessionStorage.setItem(sessionKey, '1');
+    } catch {
+      // Storage may be disabled. Internal navigations still skip the curtain.
+    }
+  }
+
+  const minimumDuration = 2400;
+  const completedHold = 350;
+  const started = performance.now();
+  let previousFrame = started;
+  let lastReadinessCheck = -Infinity;
+  let readiness = 0;
+  let pageReady = false;
+  let progress = 0;
+  let completedAt = null;
+  let frame = 0;
+  let deadline = 0;
+  let removal = 0;
+  let last = 0;
+  let opening = false;
+
+  function showProgress(value) {
+    if (value <= last) return;
+    last = value;
+    counter.textContent = value + '%';
+  }
+
+  function measureReadiness() {
+    const parsed = document.readyState !== 'loading';
+    const images = Array.from(document.images).filter(image => image.loading !== 'lazy' && !layer.contains(image));
+    const imageRatio = images.length ? images.filter(image => image.complete).length / images.length : Number(parsed);
+    const fontsReady = parsed && document.fonts.status === 'loaded';
+    const loaded = document.readyState === 'complete';
+    pageReady = loaded && fontsReady;
+    // Browsers do not expose a reliable total download size for a page. Track
+    // document parsing, eager images, fonts and the load event instead.
+    readiness = Math.min(pageReady ? 100 : 95, 5 + 20 * Number(parsed) + 45 * imageRatio + 15 * Number(fontsReady) + 15 * Number(loaded));
+    if (pageReady) readiness = 100;
+  }
+  function syncViewport() { layer.style.setProperty('--preloader-width', innerWidth + 'px'); }
+  function blockScroll(event) { event.preventDefault(); }
+  function skipWithKeyboard(event) {
+    if (['Tab', 'Escape', 'Enter', ' ', 'ArrowDown', 'ArrowUp', 'PageDown', 'PageUp', 'Home', 'End'].includes(event.key)) close();
+  }
+
+  function close() {
+    cancelAnimationFrame(frame);
+    clearTimeout(deadline);
+    clearTimeout(removal);
+    window.removeEventListener('keydown', skipWithKeyboard);
+    window.removeEventListener('pagehide', close);
+    window.removeEventListener('resize', syncViewport);
+    layer.removeEventListener('wheel', blockScroll);
+    layer.removeEventListener('touchmove', blockScroll);
+    layer.dataset.state = 'done';
+  }
+
+  function open() {
+    if (opening) return;
+    opening = true;
+    cancelAnimationFrame(frame);
+    clearTimeout(deadline);
+    layer.dataset.state = 'opening';
+    removal = setTimeout(close, 850);
+  }
+
+  function tick(now) {
+    const elapsed = now - started;
+    if (now - lastReadinessCheck >= 100) {
+      measureReadiness();
+      lastReadinessCheck = now;
+    }
+    const visualProgress = Math.min(100, elapsed / (minimumDuration - completedHold) * 100);
+    const target = Math.min(visualProgress, readiness);
+    // Smooth out resource completions and keep the visible counter monotonic.
+    progress = Math.max(progress, Math.min(target, progress + Math.min(100, now - previousFrame) * .075));
+    previousFrame = now;
+    showProgress(Math.min(last + 1, Math.floor(progress)));
+    if (last === 100 && pageReady && completedAt === null) completedAt = now;
+    if (completedAt !== null && now - completedAt >= completedHold && elapsed >= minimumDuration) open();
+    else frame = requestAnimationFrame(tick);
+  }
+
+  window.addEventListener('keydown', skipWithKeyboard);
+  window.addEventListener('pagehide', close, { once: true });
+  window.addEventListener('resize', syncViewport);
+  layer.addEventListener('wheel', blockScroll, { passive: false });
+  layer.addEventListener('touchmove', blockScroll, { passive: false });
+  layer.dataset.state = 'loading';
+  syncViewport();
+  // Even an unavailable resource must not keep the visitor on the curtain.
+  deadline = setTimeout(open, 6000);
+  frame = requestAnimationFrame(tick);
+})();1d:[["$","div",null,{"id":"site-preloader","className":"YqY1ba_curtain","data-admin-path":"/udachny-poselok-preview/admin","data-repeat":"true","hidden":true,"aria-hidden":"true","suppressHydrationWarning":true,"children":[["$","div",null,{"className":"YqY1ba_brand","children":[["$","img",null,{"className":"YqY1ba_ring","src":"/udachny-poselok-preview/icons/preloader-ring.svg","width":264,"height":276,"alt":""}],["$","img",null,{"className":"YqY1ba_symbol","src":"/udachny-poselok-preview/icons/preloader-symbol.svg","width":91.8667,"height":106,"alt":""}]]}],["$","span",null,{"className":"YqY1ba_counter","data-preloader-counter":true,"suppressHydrationWarning":true,"children":"0%"}]]}],["$","script",null,{"nonce":"$undefined","dangerouslySetInnerHTML":{"__html":"$28"}}]]
+1e:null
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+29:I[27201,["$4"],"IconMark"]
+d:null
+13:[["$","title","0",{"children":"Родник — земельные участки | Удачный посёлок"}],["$","meta","1",{"name":"description","content":"Участки в посёлке «Родник» от 1 730 000 ₽. Всеволожский район, 20 минут от Санкт-Петербурга. Генплан, фотографии и запись на просмотр."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Родник — земельные участки | Удачный посёлок"}],["$","meta","4",{"property":"og:description","content":"Участки в посёлке «Родник» от 1 730 000 ₽. Всеволожский район, 20 минут от Санкт-Петербурга. Генплан, фотографии и запись на просмотр."}],["$","meta","5",{"property":"og:url","content":"https://katysfreel.github.io/udachny-poselok-preview/poselki/rodnik/"}],["$","meta","6",{"property":"og:site_name","content":"Удачный посёлок"}],["$","meta","7",{"property":"og:locale","content":"ru_RU"}],["$","meta","8",{"property":"og:image","content":"https://katysfreel.github.io/udachny-poselok-preview/images/settlements/rodnik/hero.webp"}],["$","meta","9",{"property":"og:image:alt","content":"Посёлок Родник с высоты"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Родник — земельные участки | Удачный посёлок"}],["$","meta","13",{"name":"twitter:description","content":"Участки в посёлке «Родник» от 1 730 000 ₽. Всеволожский район, 20 минут от Санкт-Петербурга. Генплан, фотографии и запись на просмотр."}],["$","meta","14",{"name":"twitter:image","content":"https://katysfreel.github.io/udachny-poselok-preview/images/settlements/rodnik/hero.webp"}],["$","meta","15",{"name":"twitter:image:alt","content":"Посёлок Родник с высоты"}],["$","link","16",{"rel":"icon","href":"/udachny-poselok-preview/icon.svg?icon.3r-0sr-dpp9m1.svg","sizes":"any","type":"image/svg+xml"}],["$","$L29","17",{}]]

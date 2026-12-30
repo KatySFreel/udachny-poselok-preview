@@ -1,9 +1,9 @@
 2:"$Sreact.fragment"
-3:"/udachny-poselok-preview/_next/static/chunks/314jk5v79m6xr.js"
+3:"/udachny-poselok-preview/_next/static/chunks/1ov0ndpz97pls.js"
 4:I[39756,["$3"],"default"]
 5:I[37457,["$3"],"default"]
-e:"/udachny-poselok-preview/_next/static/chunks/16eimhcelzalz.js"
-f:"/udachny-poselok-preview/_next/static/chunks/2sxuih1uprksd.js"
+e:"/udachny-poselok-preview/_next/static/chunks/2mu938xgyzk17.js"
+f:"/udachny-poselok-preview/_next/static/chunks/27f23o84iozyt.js"
 10:"/udachny-poselok-preview/_next/static/chunks/0p1noyokg4rnk.js"
 11:I[48303,["$3","$e","$f","$10"],"SiteHeader"]
 12:"HouseProjectHero"
@@ -21,7 +21,7 @@ d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 b:[["children",{"s":"resten","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$7","s":"$8"},"c":"$Qd"}]]
 9:[["children",{"s":"proekty","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
 1:[["children",{"s":"doma","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L2e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L30",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$31",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Проект дома «Рестен» — Удачный посёлок"}],["$","meta","1",{"name":"description","content":"Проект дома «Рестен»: 9 × 9,5 м, две спальни и терраса. Планировки «Рестен» и «Рестен +» с сауной. Строительство от 5 400 000 ₽."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Проект дома «Рестен» — Удачный посёлок"}],["$","meta","4",{"property":"og:description","content":"Проект дома «Рестен»: 9 × 9,5 м, две спальни и терраса. Планировки «Рестен» и «Рестен +» с сауной. Строительство от 5 400 000 ₽."}],["$","meta","5",{"property":"og:url","content":"https://katysfreel.github.io/udachny-poselok-preview/doma/proekty/resten/"}],["$","meta","6",{"property":"og:site_name","content":"Удачный посёлок"}],["$","meta","7",{"property":"og:locale","content":"ru_RU"}],["$","meta","8",{"property":"og:image","content":"https://katysfreel.github.io/udachny-poselok-preview/images/house-projects/resten/hero.webp"}],["$","meta","9",{"property":"og:image:alt","content":"Проект дома «Рестен»"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Проект дома «Рестен» — Удачный посёлок"}],["$","meta","13",{"name":"twitter:description","content":"Проект дома «Рестен»: 9 × 9,5 м, две спальни и терраса. Планировки «Рестен» и «Рестен +» с сауной. Строительство от 5 400 000 ₽."}],["$","meta","14",{"name":"twitter:image","content":"https://katysfreel.github.io/udachny-poselok-preview/images/house-projects/resten/hero.webp"}],["$","meta","15",{"name":"twitter:image:alt","content":"Проект дома «Рестен»"}],["$","link","16",{"rel":"icon","href":"/udachny-poselok-preview/icon.svg?icon.3r-0sr-dpp9m1.svg","sizes":"any","type":"image/svg+xml"}],["$","$L32","17",{}]]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$8"}},"a":"$@34","u":"$@35","b":"ZqHo5LdLQqqarg9b1tbfu"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L2e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L30",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$31",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Проект дома «Рестен» — Удачный посёлок"}],["$","meta","1",{"name":"description","content":"Проект дома «Рестен»: 9 × 9,5 м, две спальни и терраса. Планировки «Рестен» и «Рестен +» с сауной. Строительство от 5 400 000 ₽."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Проект дома «Рестен» — Удачный посёлок"}],["$","meta","4",{"property":"og:description","content":"Проект дома «Рестен»: 9 × 9,5 м, две спальни и терраса. Планировки «Рестен» и «Рестен +» с сауной. Строительство от 5 400 000 ₽."}],["$","meta","5",{"property":"og:url","content":"https://katysfreel.github.io/udachny-poselok-preview/doma/proekty/resten/"}],["$","meta","6",{"property":"og:site_name","content":"Удачный посёлок"}],["$","meta","7",{"property":"og:locale","content":"ru_RU"}],["$","meta","8",{"property":"og:image","content":"https://katysfreel.github.io/udachny-poselok-preview/images/house-projects/resten/hero.webp"}],["$","meta","9",{"property":"og:image:alt","content":"Проект дома «Рестен»"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Проект дома «Рестен» — Удачный посёлок"}],["$","meta","13",{"name":"twitter:description","content":"Проект дома «Рестен»: 9 × 9,5 м, две спальни и терраса. Планировки «Рестен» и «Рестен +» с сауной. Строительство от 5 400 000 ₽."}],["$","meta","14",{"name":"twitter:image","content":"https://katysfreel.github.io/udachny-poselok-preview/images/house-projects/resten/hero.webp"}],["$","meta","15",{"name":"twitter:image:alt","content":"Проект дома «Рестен»"}],["$","link","16",{"rel":"icon","href":"/udachny-poselok-preview/icon.svg?icon.3r-0sr-dpp9m1.svg","sizes":"any","type":"image/svg+xml"}],["$","$L32","17",{}]]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$8"}},"a":"$@34","u":"$@35","b":"0vUGBntQ1DshbgQbm2ZTD"}
 36:"HouseProjectPlan"
 37:I[84969,["$3","$e","$f","$10"],"$36"]
 38:"HouseCalculationForm"
@@ -42,7 +42,7 @@ b:[["children",{"s":"resten","h":96,"d":{"r":["$","$2","c",{"children":[null,["$
 :HL["/udachny-poselok-preview/icons/arrow.svg","image"]
 :HL["/udachny-poselok-preview/icons/settlement-catalog-arrow.svg","image"]
 :HL["/udachny-poselok-preview/_next/static/chunks/3tf5mf7nkgw5h.css","style"]
-:HL["/udachny-poselok-preview/_next/static/chunks/07o4hw9jhfo90.css","style"]
+:HL["/udachny-poselok-preview/_next/static/chunks/1gj9vmsdt4pjk.css","style"]
 14:["$","img",null,{"className":"AldAXG_media","src":"/udachny-poselok-preview/images/house-projects/uyutnyy/material.svg","width":24,"height":24,"alt":""}]
 15:["$","dd",null,{"children":"Каркас"}]
 16:["$","dt",null,{"children":"Материал стен"}]
@@ -63,9 +63,9 @@ b:[["children",{"s":"resten","h":96,"d":{"r":["$","$2","c",{"children":[null,["$
 24:["$","$L3f",null,{"mainId":"house-main"}]
 25:["$","$L40",null,{}]
 26:["$","link","0",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/3tf5mf7nkgw5h.css","precedence":"next"}]
-27:["$","link","1",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/07o4hw9jhfo90.css","precedence":"next"}]
-28:["$","script","script-0",{"src":"/udachny-poselok-preview/_next/static/chunks/16eimhcelzalz.js","async":true}]
-29:["$","script","script-1",{"src":"/udachny-poselok-preview/_next/static/chunks/2sxuih1uprksd.js","async":true}]
+27:["$","link","1",{"rel":"stylesheet","href":"/udachny-poselok-preview/_next/static/chunks/1gj9vmsdt4pjk.css","precedence":"next"}]
+28:["$","script","script-0",{"src":"/udachny-poselok-preview/_next/static/chunks/2mu938xgyzk17.js","async":true}]
+29:["$","script","script-1",{"src":"/udachny-poselok-preview/_next/static/chunks/27f23o84iozyt.js","async":true}]
 2a:["$","script","script-2",{"src":"/udachny-poselok-preview/_next/static/chunks/0p1noyokg4rnk.js","async":true}]
 2b:["$","$L41",null,{"children":["$","$31",null,{"name":"Next.MetadataOutlet","children":"$@42"}]}]
 35:true

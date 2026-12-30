@@ -1,6 +1,7 @@
-:HL["/udachny-poselok-preview/_next/static/chunks/3w8sdftwwd0sc.css","style"]
+:HL["/udachny-poselok-preview/_next/static/chunks/23tjfa-5o4y0s.css","style"]
 :HL["/udachny-poselok-preview/_next/static/chunks/2fg_qxybnx08d.css","style"]
-:HL["/udachny-poselok-preview/_next/static/chunks/07o4hw9jhfo90.css","style"]
+:HL["/udachny-poselok-preview/_next/static/chunks/1gj9vmsdt4pjk.css","style"]
+:HL["/udachny-poselok-preview/_next/static/chunks/23uj7-988-478.css","style"]
 :HL["/udachny-poselok-preview/fonts/Evolventa-Regular.woff","font",{"crossOrigin":"anonymous","type":"font/woff"}]
 :HL["/udachny-poselok-preview/fonts/manrope-cyrillic-wght-normal.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/udachny-poselok-preview/fonts/playfair-display-cyrillic-400-italic.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
@@ -13,4 +14,4 @@
 :HL["/udachny-poselok-preview/images/home-tablet.webp","image",{"fetchPriority":"high","media":"(768px <= width < 1024px)"}]
 :HL["/udachny-poselok-preview/icons/arrow.svg","image"]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"ZqHo5LdLQqqarg9b1tbfu","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"0vUGBntQ1DshbgQbm2ZTD","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
